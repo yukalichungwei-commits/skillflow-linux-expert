@@ -1,0 +1,228 @@
+{
+  "學習路徑": [
+    {
+      "步驟": 1,
+      "播放清單": "Docker and Kubernetes Tutorial for Beginners",
+      "新增技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Using Browser DevTools"
+      ],
+      "所有技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Using Browser DevTools"
+      ],
+      "章節詳情": [
+        {
+          "章節名稱": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+          "觀看人數": "69.4K",
+          "影片時長": "10:19:19",
+          "技能": "Debugging Memory Leaks",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8"
+        },
+        {
+          "章節名稱": "Minikube and Kubectl explained | Setup for Beginners | Kubernetes Tutorial 17",
+          "觀看人數": "229.8K",
+          "影片時長": "11:39:39",
+          "技能": "Using Browser DevTools",
+          "難度分級": "Intermediate",
+          "影片連結": "https://www.youtube.com/watch?v=E2pP1MOfo3g"
+        },
+        {
+          "章節名稱": "Complete Application Deployment using Kubernetes Components | Kubernetes Tutorial 20",
+          "觀看人數": "252.0K",
+          "影片時長": "30:27:27",
+          "技能": "Using Browser DevTools",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=EQNO_kM96Mo"
+        },
+        {
+          "章節名稱": "Setup Prometheus Monitoring on Kubernetes using Helm and Prometheus Operator | Part 1",
+          "觀看人數": "468.3K",
+          "影片時長": "25:41:41",
+          "技能": "Using Browser DevTools",
+          "難度分級": "Intermediate",
+          "影片連結": "https://www.youtube.com/watch?v=QoDqxm7ybLc"
+        },
+        {
+          "章節名稱": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+          "觀看人數": "69.4K",
+          "影片時長": "10:19:19",
+          "技能": "Debugging Issues",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8"
+        },
+        {
+          "章節名稱": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+          "觀看人數": "69.4K",
+          "影片時長": "10:19:19",
+          "技能": "Debugging Performance",
+          "難度分級": "Advanced",
+          "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8"
+        }
+      ]
+    },
+    {
+      "步驟": 1,
+      "播放清單": "Docker and Kubernetes Tutorial for Beginners",
+      "新增技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Using Browser DevTools"
+      ],
+      "所有技能": [
+        "Debugging Issues",
+        "Debugging Memory Leaks",
+        "Debugging Performance",
+        "Using Browser DevTools"
+      ],
+      "技能章節數": {
+        "Debugging Memory Leaks": 1,
+        "Using Browser DevTools": 3,
+        "Debugging Issues": 1,
+        "Debugging Performance": 1
+      },
+      "技能章節對應": {
+        "Debugging Memory Leaks": [
+          {
+            "chapter_index": 5,
+            "章節": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+            "擷取關鍵字理由": "基於關鍵詞匹配判斷: Debugging, Docker, Logs",
+            "影片時長": "10:19:19",
+            "難度分級": "Advanced",
+            "觀看人數": "69.4K",
+            "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8",
+            "matched_reason": {
+              "matched_fields": {
+                "tags": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "tag_exact"
+            }
+          }
+        ],
+        "Using Browser DevTools": [
+          {
+            "chapter_index": 18,
+            "章節": "Minikube and Kubectl explained | Setup for Beginners | Kubernetes Tutorial 17",
+            "擷取關鍵字理由": "This chapter focuses on setting up a local Kubernetes environment using Minikube and Kubectl. This involves managing processes (running Minikube), and potentially managing packages for specific Kubernetes components.",
+            "影片時長": "11:39:39",
+            "難度分級": "Intermediate",
+            "觀看人數": "229.8K",
+            "影片連結": "https://www.youtube.com/watch?v=E2pP1MOfo3g",
+            "matched_reason": {
+              "matched_fields": {
+                "擷取關鍵字理由": [
+                  "using"
+                ]
+              },
+              "matched_keywords": [
+                "using"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 21,
+            "章節": "Complete Application Deployment using Kubernetes Components | Kubernetes Tutorial 20",
+            "擷取關鍵字理由": "Kubernetes的主要功能是容器化應用程序的部署和管理，涉及到网络配置和服务发现等高级概念",
+            "影片時長": "30:27:27",
+            "難度分級": "Advanced",
+            "觀看人數": "252.0K",
+            "影片連結": "https://www.youtube.com/watch?v=EQNO_kM96Mo",
+            "matched_reason": {
+              "matched_fields": {
+                "title": [
+                  "using"
+                ]
+              },
+              "matched_keywords": [
+                "using"
+              ],
+              "method": "single_field_strict"
+            }
+          },
+          {
+            "chapter_index": 31,
+            "章節": "Setup Prometheus Monitoring on Kubernetes using Helm and Prometheus Operator | Part 1",
+            "擷取關鍵字理由": "Setting up Prometheus monitoring on Kubernetes involves using Helm for package management of the Prometheus Operator, which requires understanding of containerization concepts for deploying to Kubernetes.  It also implies basic understanding of system services for managing Prometheus Operator deployments.",
+            "影片時長": "25:41:41",
+            "難度分級": "Intermediate",
+            "觀看人數": "468.3K",
+            "影片連結": "https://www.youtube.com/watch?v=QoDqxm7ybLc",
+            "matched_reason": {
+              "matched_fields": {
+                "title": [
+                  "using"
+                ],
+                "擷取關鍵字理由": [
+                  "using"
+                ]
+              },
+              "matched_keywords": [
+                "using",
+                "using"
+              ],
+              "method": "multi_field_strict"
+            }
+          }
+        ],
+        "Debugging Issues": [
+          {
+            "chapter_index": 5,
+            "章節": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+            "擷取關鍵字理由": "基於關鍵詞匹配判斷: Debugging, Docker, Logs",
+            "影片時長": "10:19:19",
+            "難度分級": "Advanced",
+            "觀看人數": "69.4K",
+            "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8",
+            "matched_reason": {
+              "matched_fields": {
+                "tags": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "tag_exact"
+            }
+          }
+        ],
+        "Debugging Performance": [
+          {
+            "chapter_index": 5,
+            "章節": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+            "擷取關鍵字理由": "基於關鍵詞匹配判斷: Debugging, Docker, Logs",
+            "影片時長": "10:19:19",
+            "難度分級": "Advanced",
+            "觀看人數": "69.4K",
+            "影片連結": "https://www.youtube.com/watch?v=tLK9nNFHWH8",
+            "matched_reason": {
+              "matched_fields": {
+                "tags": [
+                  "debugging"
+                ]
+              },
+              "matched_keywords": [
+                "debugging"
+              ],
+              "method": "tag_exact"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "未覆蓋技能": [],
+  "補充建議": {}
+}
